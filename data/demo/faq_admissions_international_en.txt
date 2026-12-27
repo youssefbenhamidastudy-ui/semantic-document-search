@@ -1,0 +1,24 @@
+FICTIONAL INTERNATIONAL GRADUATE ADMISSIONS FAQ
+(Original demo document created for Semantic Document Search Engine.)
+
+Q1: What are the typical application deadlines for the autumn semester?
+Priority review for scholarships closes on February 15. General international applications remain open until April 30,
+while EU candidates may submit files until June 15. Incomplete dossiers missing transcripts or language certificates
+are deferred to the next cycle.
+
+Q2: What language certificates are accepted for English-taught programs?
+Applicants whose previous degree was not taught in English must submit IELTS Academic (minimum overall score 6.5),
+TOEFL iBT (minimum 88), or Cambridge C1 Advanced. French-taught tracks generally ask for DELF B2 or DALF C1.
+
+Q3: How long does the student visa process take after receiving an acceptance letter?
+Consular processing times vary significantly by country, typically between four and twelve weeks. Admitted students
+should schedule embassy appointments immediately after paying any required seat deposit and preparing proof of financial
+resources and health insurance.
+
+Q4: What makes a strong technical portfolio for Master's programs in AI or Data Science?
+Admissions committees value well-documented GitHub repositories featuring reproducible experiments, automated unit tests,
+clear problem statements, honest discussion of limitations, and concise README instructions rather than copied notebook tutorials.
+
+Q5: Are housing options available on campus?
+A limited number of subsidized studio apartments are reserved for first-year international students who confirm admission
+before May 1. Others receive guidance for verified private residences and roommate platforms near campus transit lines.

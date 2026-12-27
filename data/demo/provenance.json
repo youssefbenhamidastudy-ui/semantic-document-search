@@ -1,0 +1,140 @@
+{
+  "corpus_name": "Semantic Document Search Engine - Original Bilingual Demo Corpus",
+  "license": "MIT",
+  "generated_at": "2026-12-27",
+  "notice": "All files in data/demo/ are original synthetic/educational documents created specifically for demonstrating multilingual retrieval. They must never be cited as real scientific papers or official university handbooks.",
+  "documents": [
+    {
+      "filename": "northbridge_ai_data_msc_en.pdf",
+      "title": "Northbridge Institute of Technology (Fictional) - MSc in AI & Large-Scale Data Analytics",
+      "format": "pdf",
+      "language": "en",
+      "origin_url": "N/A (locally generated original demo document)",
+      "author": "Original demo document authored locally for Semantic Document Search Engine",
+      "license": "MIT",
+      "retrieved_at": "2026-12-27",
+      "is_synthetic_demo": "true"
+    },
+    {
+      "filename": "institut_lumiere_master_ia_fr.pdf",
+      "title": "Institut Lumière (Fictif) - Master Apprentissage Automatique et Données Massives",
+      "format": "pdf",
+      "language": "fr",
+      "origin_url": "N/A (locally generated original demo document)",
+      "author": "Original demo document authored locally for Semantic Document Search Engine",
+      "license": "MIT",
+      "retrieved_at": "2026-12-27",
+      "is_synthetic_demo": "true"
+    },
+    {
+      "filename": "alpine_cybersecurity_msc_en.pdf",
+      "title": "Alpine Polytechnic (Fictional) - MSc in Cybersecurity & Distributed Trust",
+      "format": "pdf",
+      "language": "en",
+      "origin_url": "N/A (locally generated original demo document)",
+      "author": "Original demo document authored locally for Semantic Document Search Engine",
+      "license": "MIT",
+      "retrieved_at": "2026-12-27",
+      "is_synthetic_demo": "true"
+    },
+    {
+      "filename": "ecole_rhone_cloud_devops_fr.pdf",
+      "title": "École Supérieure du Rhône (Fictive) - Mastère Architecture Cloud & DevOps",
+      "format": "pdf",
+      "language": "fr",
+      "origin_url": "N/A (locally generated original demo document)",
+      "author": "Original demo document authored locally for Semantic Document Search Engine",
+      "license": "MIT",
+      "retrieved_at": "2026-12-27",
+      "is_synthetic_demo": "true"
+    },
+    {
+      "filename": "guide_recherche_information_fr.pdf",
+      "title": "Fondamentaux de la Recherche d'Information Moderne",
+      "format": "pdf",
+      "language": "fr",
+      "origin_url": "N/A (locally generated original demo document)",
+      "author": "Original demo document authored locally for Semantic Document Search Engine",
+      "license": "MIT",
+      "retrieved_at": "2026-12-27",
+      "is_synthetic_demo": "true"
+    },
+    {
+      "filename": "nlp_transformers_primer_en.pdf",
+      "title": "Introduction to Transformer Models and Multilingual Sentence Embeddings",
+      "format": "pdf",
+      "language": "en",
+      "origin_url": "N/A (locally generated original demo document)",
+      "author": "Original demo document authored locally for Semantic Document Search Engine",
+      "license": "MIT",
+      "retrieved_at": "2026-12-27",
+      "is_synthetic_demo": "true"
+    },
+    {
+      "filename": "helios_robotics_vision_msc_en.docx",
+      "title": "Helios University (Fictional) - MSc in Robotics, Autonomous Systems & Computer Vision",
+      "format": "docx",
+      "language": "en",
+      "origin_url": "N/A (locally generated original demo document)",
+      "author": "Original demo document authored locally for Semantic Document Search Engine",
+      "license": "MIT",
+      "retrieved_at": "2026-12-27",
+      "is_synthetic_demo": "true"
+    },
+    {
+      "filename": "universite_sud_bioinformatique_fr.docx",
+      "title": "Université du Sud (Fictive) - Master Bio-informatique et Données Génomiques",
+      "format": "docx",
+      "language": "fr",
+      "origin_url": "N/A (locally generated original demo document)",
+      "author": "Original demo document authored locally for Semantic Document Search Engine",
+      "license": "MIT",
+      "retrieved_at": "2026-12-27",
+      "is_synthetic_demo": "true"
+    },
+    {
+      "filename": "data_engineering_handbook_en.md",
+      "title": "Modern Data Engineering Patterns (Original Technical Note)",
+      "format": "md",
+      "language": "en",
+      "origin_url": "N/A (locally generated original demo document)",
+      "author": "Original demo document authored locally for Semantic Document Search Engine",
+      "license": "MIT",
+      "retrieved_at": "2026-12-27",
+      "is_synthetic_demo": "true"
+    },
+    {
+      "filename": "ethique_ia_rgpd_note_fr.md",
+      "title": "Gouvernance de l'IA, Protection de la Vie Privée et Réglementation Européenne",
+      "format": "md",
+      "language": "fr",
+      "origin_url": "N/A (locally generated original demo document)",
+      "author": "Original demo document authored locally for Semantic Document Search Engine",
+      "license": "MIT",
+      "retrieved_at": "2026-12-27",
+      "is_synthetic_demo": "true"
+    },
+    {
+      "filename": "faq_admissions_international_en.txt",
+      "title": "Fictional International Graduate Admissions FAQ",
+      "format": "txt",
+      "language": "en",
+      "origin_url": "N/A (locally generated original demo document)",
+      "author": "Original demo document authored locally for Semantic Document Search Engine",
+      "license": "MIT",
+      "retrieved_at": "2026-12-27",
+      "is_synthetic_demo": "true"
+    },
+    {
+      "filename": "guide_bourses_mobilite_fr.txt",
+      "title": "Guide Fictif des Bourses, Financements et Mobilité Étudiante",
+      "format": "txt",
+      "language": "fr",
+      "origin_url": "N/A (locally generated original demo document)",
+      "author": "Original demo document authored locally for Semantic Document Search Engine",
+      "license": "MIT",
+      "retrieved_at": "2026-12-27",
+      "is_synthetic_demo": "true"
+    }
+  ]
+}

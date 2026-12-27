@@ -1,0 +1,201 @@
+{
+  "benchmark_name": "Multilingual Retrieval Evaluation Benchmark v1.0",
+  "num_queries": 24,
+  "languages": ["en", "fr"],
+  "categories": ["lexical", "semantic", "cross_lingual", "hybrid"],
+  "notes": "Balanced 24-query suite with 6 queries per category (3 EN, 3 FR). Designed to stress-test exact lexical matching, paraphrased semantic matching, cross-lingual retrieval (FR->EN and EN->FR), and multi-facet hybrid intent.",
+  "queries": [
+    {
+      "query_id": "Q01",
+      "text": "BM25 Okapi k1 1.5 b 0.75 TF-IDF",
+      "language": "fr",
+      "category": "lexical",
+      "target_language": "fr",
+      "notes": "Exact IR formula parameters"
+    },
+    {
+      "query_id": "Q02",
+      "text": "ROS2 SLAM LiDAR obstacle avoidance",
+      "language": "en",
+      "category": "lexical",
+      "target_language": "en",
+      "notes": "Robotics exact acronyms"
+    },
+    {
+      "query_id": "Q03",
+      "text": "Apache Kafka Parquet lakehouse ELT",
+      "language": "en",
+      "category": "lexical",
+      "target_language": "en",
+      "notes": "Exact data engineering stack names"
+    },
+    {
+      "query_id": "Q04",
+      "text": "Kubernetes Terraform Ansible Prometheus Grafana",
+      "language": "fr",
+      "category": "lexical",
+      "target_language": "fr",
+      "notes": "Exact DevOps toolchain"
+    },
+    {
+      "query_id": "Q05",
+      "text": "AES-GCM TLS 1.3 SHA-256 Zero-Trust",
+      "language": "en",
+      "category": "lexical",
+      "target_language": "en",
+      "notes": "Exact cryptographic standards"
+    },
+    {
+      "query_id": "Q06",
+      "text": "Erasmus+ Snakemake RNA-seq",
+      "language": "fr",
+      "category": "lexical",
+      "target_language": "fr",
+      "notes": "Multi-term exact keyword query spanning two French documents"
+    },
+    {
+      "query_id": "Q07",
+      "text": "Which degree trains students to defend corporate networks against digital intrusions and ransomware?",
+      "language": "en",
+      "category": "semantic",
+      "target_language": "en",
+      "notes": "Paraphrase avoiding 'cybersecurity', 'cryptography', 'SOC'"
+    },
+    {
+      "query_id": "Q08",
+      "text": "How can I reduce memory pressure and startup latency when running sentence embedding models locally without a GPU?",
+      "language": "en",
+      "category": "semantic",
+      "target_language": "en",
+      "notes": "Conceptual NLP deployment question"
+    },
+    {
+      "query_id": "Q09",
+      "text": "What should an international applicant prepare before moving abroad for graduate studies?",
+      "language": "en",
+      "category": "semantic",
+      "target_language": "en",
+      "notes": "Paraphrase for visa, housing, English cert, portfolio"
+    },
+    {
+      "query_id": "Q10",
+      "text": "Comment encadrer légalement la protection de la vie privée et les risques des algorithmes en Europe ?",
+      "language": "fr",
+      "category": "semantic",
+      "target_language": "fr",
+      "notes": "Paraphrase without writing 'RGPD' or 'AI Act'"
+    },
+    {
+      "query_id": "Q11",
+      "text": "Quelle formation combine biologie moléculaire, statistiques médicales et confidentialité des dossiers patients ?",
+      "language": "fr",
+      "category": "semantic",
+      "target_language": "fr",
+      "notes": "Paraphrase avoiding 'bio-informatique', 'génomique', 'RGPD'"
+    },
+    {
+      "query_id": "Q12",
+      "text": "Comment obtenir une aide financière pour payer mes études ou partir un semestre dans un autre pays européen ?",
+      "language": "fr",
+      "category": "semantic",
+      "target_language": "fr",
+      "notes": "Paraphrase avoiding 'bourses' and 'Erasmus+'"
+    },
+    {
+      "query_id": "Q13",
+      "text": "Quelles universités proposent des formations spécialisées en intelligence artificielle et Big Data ?",
+      "language": "fr",
+      "category": "cross_lingual",
+      "target_language": "both",
+      "notes": "Flagship query from project specification; relevant docs in both FR and EN"
+    },
+    {
+      "query_id": "Q14",
+      "text": "Quels programmes enseignent la robotique autonome, les capteurs embarqués et la vision par ordinateur ?",
+      "language": "fr",
+      "category": "cross_lingual",
+      "target_language": "en",
+      "notes": "French query targeting English DOCX (Helios University)"
+    },
+    {
+      "query_id": "Q15",
+      "text": "Comment fonctionne le mécanisme d'attention dans les modèles de langue multilingues ?",
+      "language": "fr",
+      "category": "cross_lingual",
+      "target_language": "en",
+      "notes": "French query targeting English NLP primer PDF"
+    },
+    {
+      "query_id": "Q16",
+      "text": "Which French-language degree covers cloud automation, container orchestration, and observability?",
+      "language": "en",
+      "category": "cross_lingual",
+      "target_language": "fr",
+      "notes": "English query targeting French PDF (École Supérieure du Rhône)"
+    },
+    {
+      "query_id": "Q17",
+      "text": "Explain how Reciprocal Rank Fusion combines lexical ranking and cosine similarity metrics like nDCG.",
+      "language": "en",
+      "category": "cross_lingual",
+      "target_language": "fr",
+      "notes": "English query targeting French IR technical note"
+    },
+    {
+      "query_id": "Q18",
+      "text": "What are the European rules for high-risk artificial intelligence audits and data minimization?",
+      "language": "en",
+      "category": "cross_lingual",
+      "target_language": "fr",
+      "notes": "English query targeting French Markdown note on AI Act & RGPD"
+    },
+    {
+      "query_id": "Q19",
+      "text": "Northbridge MSc tuition fees, merit scholarships, and Capstone Thesis ECTS requirements",
+      "language": "en",
+      "category": "hybrid",
+      "target_language": "en",
+      "notes": "Entity name + financial/academic concepts"
+    },
+    {
+      "query_id": "Q20",
+      "text": "IELTS B2 minimum score and GitHub portfolio advice for AI Master admission",
+      "language": "en",
+      "category": "hybrid",
+      "target_language": "both",
+      "notes": "Exact certificate code + conceptual guidance across EN docs"
+    },
+    {
+      "query_id": "Q21",
+      "text": "PostgreSQL HNSW vector indexing and data lineage validation checks",
+      "language": "en",
+      "category": "hybrid",
+      "target_language": "en",
+      "notes": "Specific index names + governance concept"
+    },
+    {
+      "query_id": "Q22",
+      "text": "Institut Lumière Apache Spark stage obligatoire et débouchés NLP",
+      "language": "fr",
+      "category": "hybrid",
+      "target_language": "fr",
+      "notes": "Institution + tool + internship concepts"
+    },
+    {
+      "query_id": "Q23",
+      "text": "Alternance FinOps et diagnostic de latence sur conteneurs en production",
+      "language": "fr",
+      "category": "hybrid",
+      "target_language": "both",
+      "notes": "Exact terms 'alternance'/'FinOps' + observability/funding docs"
+    },
+    {
+      "query_id": "Q24",
+      "text": "FAISS IndexFlatIP et risque de biais ou de mauvaise interprétation des scores",
+      "language": "fr",
+      "category": "hybrid",
+      "target_language": "fr",
+      "notes": "Exact library symbol + interpretability concepts"
+    }
+  ]
+}

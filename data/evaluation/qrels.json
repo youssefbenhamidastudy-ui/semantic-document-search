@@ -1,0 +1,90 @@
+{
+  "annotation_policy": "Reference annotations constructed manually for this 12-document demo corpus. Grades: 2 = highly relevant (primary answer), 1 = partially relevant (supporting or tangential answer). Omitted doc_ids have grade 0. Not a universal ground truth.",
+  "qrels": {
+    "Q01": {
+      "guide_recherche_information_fr": 2
+    },
+    "Q02": {
+      "helios_robotics_vision_msc_en": 2
+    },
+    "Q03": {
+      "data_engineering_handbook_en": 2
+    },
+    "Q04": {
+      "ecole_rhone_cloud_devops_fr": 2,
+      "alpine_cybersecurity_msc_en": 1
+    },
+    "Q05": {
+      "alpine_cybersecurity_msc_en": 2
+    },
+    "Q06": {
+      "guide_bourses_mobilite_fr": 2,
+      "universite_sud_bioinformatique_fr": 2
+    },
+    "Q07": {
+      "alpine_cybersecurity_msc_en": 2
+    },
+    "Q08": {
+      "nlp_transformers_primer_en": 2,
+      "guide_recherche_information_fr": 1
+    },
+    "Q09": {
+      "faq_admissions_international_en": 2,
+      "guide_bourses_mobilite_fr": 1
+    },
+    "Q10": {
+      "ethique_ia_rgpd_note_fr": 2,
+      "universite_sud_bioinformatique_fr": 1
+    },
+    "Q11": {
+      "universite_sud_bioinformatique_fr": 2,
+      "ethique_ia_rgpd_note_fr": 1
+    },
+    "Q12": {
+      "guide_bourses_mobilite_fr": 2,
+      "faq_admissions_international_en": 1
+    },
+    "Q13": {
+      "northbridge_ai_data_msc_en": 2,
+      "institut_lumiere_master_ia_fr": 2
+    },
+    "Q14": {
+      "helios_robotics_vision_msc_en": 2
+    },
+    "Q15": {
+      "nlp_transformers_primer_en": 2
+    },
+    "Q16": {
+      "ecole_rhone_cloud_devops_fr": 2
+    },
+    "Q17": {
+      "guide_recherche_information_fr": 2
+    },
+    "Q18": {
+      "ethique_ia_rgpd_note_fr": 2,
+      "alpine_cybersecurity_msc_en": 1
+    },
+    "Q19": {
+      "northbridge_ai_data_msc_en": 2,
+      "guide_bourses_mobilite_fr": 1
+    },
+    "Q20": {
+      "faq_admissions_international_en": 2,
+      "northbridge_ai_data_msc_en": 2
+    },
+    "Q21": {
+      "data_engineering_handbook_en": 2
+    },
+    "Q22": {
+      "institut_lumiere_master_ia_fr": 2
+    },
+    "Q23": {
+      "ecole_rhone_cloud_devops_fr": 2,
+      "guide_bourses_mobilite_fr": 1
+    },
+    "Q24": {
+      "guide_recherche_information_fr": 2,
+      "ethique_ia_rgpd_note_fr": 1
+    }
+  }
+}
